@@ -10,20 +10,20 @@
 <meta property="og:title" content="Seward Park Table Tennis">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://willieip.me/seward-park/play/">
-<meta property="og:image" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
-<meta property="og:image:secure_url" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
+<meta property="og:image" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
+<meta property="og:image:secure_url" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1812">
 <meta property="og:image:height" content="1282">
-<meta property="og:image:alt" content="All ten Seward Park players posing with their paddles behind the table.">
+<meta property="og:image:alt" content="All eleven Seward Park players posing with their paddles behind the table.">
 <meta property="og:description" content="First to 11, win by two.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Seward Park Table Tennis">
-<meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
-<meta name="twitter:image:alt" content="All ten Seward Park players posing with their paddles behind the table.">
+<meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
+<meta name="twitter:image:alt" content="All eleven Seward Park players posing with their paddles behind the table.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-2c0090b01341.js"></script>
-<script defer fetchpriority="high" src="assets/models-459e377670a7.js"></script>
+<script defer fetchpriority="high" src="assets/game-42b3ab2eae16.js"></script>
+<script defer fetchpriority="high" src="assets/models-543f7aedd232.js"></script>
 <script defer fetchpriority="high" src="assets/courtyard-d34af9ffe059.js"></script>
 <script defer fetchpriority="low" src="assets/visitors-5a1034f87e6a.js"></script>
 <script defer fetchpriority="low" src="assets/one-more-game-af5a55ce3ce4.js"></script>
@@ -75,18 +75,16 @@ button:disabled{cursor:default}
 .row b{flex:1;text-align:center;font:bold 1.73em/.9 var(--arc);color:var(--cream);letter-spacing:-.04em;margin-right:.12em}
 .row b.double{font-size:1.39em}
 #matchLabel{font:bold .69em/1.1 var(--arc);letter-spacing:.13em;color:#fff0bf;text-align:center;text-shadow:var(--outline);margin-top:.5em}
-#matchLabel.signature{display:block;letter-spacing:.01em;color:white;font-size:clamp(13px,2.1vmin,19px);text-shadow:var(--outline),0 0 9px var(--accent);margin-top:.32em}
 #tools{position:fixed;top:var(--top);right:var(--pad);display:flex;gap:11px}
 .round,.small,.secondary,.main{text-shadow:var(--outline);color:var(--cream)}
 .round{border-radius:50%;height:38px;width:38px;font-size:23px;box-shadow:var(--lens);background:var(--orb)}
 .round svg.ic,.small svg.ic{stroke-width:1.8;width:20px;height:20px;filter:drop-shadow(0 1px 1px #0b0b27)}
-#menu{--glow:#ffa070;--core:#b5293f}
-#menu span{display:none}
+#tools #menu{--glow:#ffa070;--core:#b5293f;width:auto;min-width:77px;padding:0 16px;border-radius:24px;font-size:17px}
 .small{height:44px;padding:0 15px 0 0;border-radius:22px 0 0 22px;background:var(--glass)}
 .small:not(#wind) svg:first-child,#parkControls button:before{width:39px;height:39px;border-radius:50%;background:var(--orb);box-shadow:var(--lens);padding:8px;flex:none;color:#fff}
 #roster{--glow:#63d4ff;--core:#144298}
 #how{--glow:#cf8bff;--core:#742a90}
-#wind{position:fixed;right:var(--pad);top:calc(var(--top) + 52px);height:33px;padding:0 5px 0 17px;font:bold 17px/1 var(--arc);gap:7px;transition:none;background:linear-gradient(90deg,transparent,#0c143577);border-radius:0}
+#wind{display:flex;align-items:center;pointer-events:none;position:fixed;right:var(--pad);top:calc(var(--top) + 52px);height:33px;padding:0 5px 0 17px;font:bold 17px/1 var(--arc);gap:7px;transition:none;background:linear-gradient(90deg,transparent,#0c143577);border-radius:0}
 #wind svg{width:26px;height:20px;color:var(--sky)}
 #wind.left svg{transform:scaleX(-1)}
 #wind.soon,#wind.strong,#wind.strong svg{color:var(--acid)}
@@ -138,6 +136,11 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #matchActions button{flex:1;margin:0;min-height:44px}
 #explore{background:linear-gradient(90deg,#102e3d,#175347 50%,#102e3d);color:#f1fff6}
 #extra{display:flex;gap:10px}
+#extra .secondary{flex:1;min-height:44px}
+#donate{display:inline-flex;align-items:center;justify-content:center;gap:.38em;text-decoration:none;touch-action:manipulation;font-family:var(--arc);font-weight:bold;line-height:1.12;letter-spacing:.01em;background:linear-gradient(90deg,transparent,#18574f 24%,#15483f 76%,transparent);color:#d4fff0}
+#donate svg{width:1em;height:1em;stroke-width:2}
+#donate:hover{filter:brightness(1.2)}
+#donate:focus-visible{outline:2px solid var(--acid);outline-offset:2px}
 #rules{font:17px/1.25 var(--arc);background:#0a0e328a;padding:1px 14px;border-block:1px solid;border-image:var(--rules) 1}
 @media(min-width:680px) and (max-height:595px){
  .modal:has(#rules:not([hidden])){width:min(790px,100%)}
@@ -173,7 +176,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #sides button{height:44px;justify-content:space-between;padding:0 18px;border-block:1px solid #acc6e077;background-color:#0e103d70}
 #sides b{font-weight:400;font-size:16px;opacity:.94}
 #sides span{font-size:20px}
-#faces{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px;margin:24px 0 20px}
+#faces{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:12px;margin:24px 0 20px}
 #faces button{display:flex;min-width:0;flex-direction:column;gap:0;position:relative;background:none;text-shadow:var(--outline);padding-bottom:4px}
 #faces img{display:block;width:100%;aspect-ratio:1;object-fit:contain;object-position:center bottom;background:radial-gradient(ellipse at 40% 35%,#cfddff77,#3432769e 49%,#18133fb3 73%),var(--color);border-radius:50%;border:2px solid #bdc8eb;box-shadow:var(--lens)}
 #faces strong{font:bold clamp(14px,1.48vw,17px)/1 var(--arc);margin:11px 0 4px}
@@ -186,20 +189,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #faces .picked img{background:radial-gradient(ellipse at 45% 36%,#ffcdaa,#b5283b 62%,#450829);border-color:#ffe895;box-shadow:var(--lens),0 0 0 3px #e4aa55,0 0 19px #f9be5abd}
 #bio{display:grid;grid-template-columns:42% 1fr;align-items:center;gap:20px;padding:14px 20px;background:linear-gradient(90deg,transparent,#090d308f 20%,#0a0b2c9e 80%,transparent);border-block:1px solid;border-image:var(--rules) 1}
 #bio b{display:block;font:italic 28px/1.12 var(--arc);text-shadow:2px 3px 0 var(--dark)}
-#special{display:block;font-weight:bold;color:var(--acid);font-size:16px;margin-top:4px}
 #stats{display:grid;gap:7px}
-#finishBio{display:flex;justify-content:center;align-items:baseline;gap:10px;flex-wrap:wrap;text-align:center;margin:10px 0 0;line-height:1.25}
-#finishBio span:first-child{font:700 13px/1.3 var(--arc);letter-spacing:.08em;color:#bfd4ee;text-transform:uppercase}
-#finishName{font:bold italic 20px/1.2 var(--arc);text-shadow:var(--outline);color:color-mix(in srgb,var(--accent) 72%,white)}
-#finishDetail{font-size:15px;color:#f4f6ff}
-#finishTip{font-size:13px;color:#c0def8;text-align:center;margin:6px 0 0}
-#finishTip b{color:var(--acid)}
-@media(max-width:609px),(max-height:550px){
- #finishBio{gap:3px 7px;margin-top:7px}
- #finishName{font-size:17px}
- #finishDetail{font-size:14px}
-}
-@media(max-width:520px){#finishDetail{flex-basis:100%}}
 #stats div{display:grid;grid-template-columns:72px repeat(5,1fr);gap:4px;align-items:center;font:14px/1 var(--arc);text-transform:uppercase}
 #stats i{display:block;background:#34516d;box-shadow:1px 2px 0 var(--dark);border-radius:2px;height:12px;}
 #stats .on{background:linear-gradient(#eaffff,#97edfc 35%,#4188ac)}
@@ -229,7 +219,7 @@ body.portrait #court{cursor:default}
  #faces small{font-size:12px}#faces button i{font-size:10px;top:2px;left:2px;padding:3px 6px}
  #sides button{gap:0;height:45px;flex-direction:column;justify-content:center;padding:0 3px}
  #sides button span{font-size:15px}#sides button b{font-size:11px;margin-bottom:3px}
- #bio{gap:8px;padding:10px 12px}#bio b{font-size:20px}#special{font-size:14px}
+ #bio{gap:8px;padding:10px 12px}#bio b{font-size:20px}
  #stats div{grid-template-columns:61px repeat(5,1fr);font-size:11.5px;gap:2px}
  .modal h2{font-size:27px}#close{top:10px;right:10px}
 }
@@ -256,7 +246,7 @@ body.portrait #court{cursor:default}
  #roster,#shot{padding:0 8px 0 0;gap:6px}
  #point{font-size:30px}#note{top:17%}
 }
-@media(max-width:365px){#board{--size:30px}#matchLabel{font-size:9px}#faces strong{font-size:11px}#bio b{font-size:16px}#special{font-size:12px}#stats div{font-size:10px;grid-template-columns:49px repeat(5,1fr)}.modal h2{font-size:23px}.secondary,.seg button{font-size:12px}}
+@media(max-width:365px){#board{--size:30px}#matchLabel{font-size:9px}#faces strong{font-size:11px}#bio b{font-size:16px}#stats div{font-size:10px;grid-template-columns:49px repeat(5,1fr)}.modal h2{font-size:23px}.secondary,.seg button{font-size:12px}}
 @media(pointer:coarse){#choices kbd{display:none}}
 @media(max-height:550px){
  :root{--pad:12px}
@@ -272,8 +262,7 @@ body.portrait #court{cursor:default}
 @media(pointer:coarse),(max-width:735px),(max-height:550px){
  #tools{right:max(var(--pad),env(safe-area-inset-right))}
  #tools .round,#close{height:44px;width:44px}
- #tools #menu{width:auto;gap:5px;padding:0 13px 0 10px;border-radius:22px;font-size:16px}
- #menu span{display:inline}
+ #tools #menu{min-width:70px;padding:0 13px;font-size:16px}
  #overlay{height:100dvh;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
  .modal{overscroll-behavior:contain}
  #close{top:7px;right:7px}
@@ -286,12 +275,12 @@ body.portrait #court{cursor:default}
  .paused h2{margin-bottom:10px}
  .paused h3{margin:7px 0 3px}
  .paused .seg{padding:2px}
- .paused #resume,.paused #extra button{margin-top:10px}
+ .paused #resume,.paused #extra .secondary{margin-top:10px}
 }
 @media(min-width:540px) and (max-height:550px){
  .modal.paused{width:min(680px,100%);display:grid;grid-template-columns:1fr 2fr;gap:8px;padding:10px 14px}
  .paused h2,.paused #settings{grid-column:1/-1}
- .paused h2,.paused h3,.paused #resume,.paused #extra button{margin:0}
+ .paused h2,.paused h3,.paused #resume,.paused #extra .secondary{margin:0}
 
  .paused h3{font-size:15px;margin-bottom:2px}
  .paused #settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 14px;align-items:end}
@@ -304,6 +293,7 @@ body.portrait #court{cursor:default}
  .paused #settings>div{display:grid;grid-template-columns:26% 1fr;align-items:center}
  .paused h3{font-size:clamp(13px,3.9vw,16px);margin:0}
  .paused .seg{gap:0}
+ .paused #level button{font-size:clamp(11px,3.3vw,15px);letter-spacing:0}
  .paused .seg button{font-size:clamp(12px,3.7vw,15px)}
 }
 @media(min-width:540px) and (max-height:360px){
@@ -313,12 +303,12 @@ body.portrait #court{cursor:default}
  .paused .seg{padding-block:0}
  .paused #close{top:4px}
 }
-/* Stagger 3, 4, 3 portraits on phones without shrinking the tap targets. */
+/* Stagger 4, 4, 3 portraits on phones without shrinking the tap targets. */
 @media(max-width:539px),(min-width:540px) and (max-width:609px) and (min-height:551px),(min-width:610px) and (max-width:920px) and (min-height:761px){
  .modal.selecting{width:min(606px,100%);padding:14px}
  #faces{grid-template-columns:repeat(8,minmax(0,1fr));gap:10px 8px;margin:15px 0}
  #faces button{grid-column:span 2}
- #faces button:first-child,#faces button:nth-child(8){grid-column:2/span 2}
+ #faces button:nth-child(9){grid-column:2/span 2}
  #faces button i{left:max(0px,50% - min(5vh,47.5px))}
  #faces img{width:min(100%,10vh,95px);aspect-ratio:1}
  #faces strong{font-size:clamp(12px,3.15vw,16px);letter-spacing:0}
@@ -338,31 +328,24 @@ body.portrait #court{cursor:default}
 }
 @media(min-width:610px) and (max-width:920px) and (min-height:551px) and (max-height:760px){
  .modal.selecting{width:min(900px,100%)}
- #faces{grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
+ #faces{grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
  #faces img{width:min(100%,13vh)}
  #faces strong{font-size:clamp(11px,1.72vw,15px)}
  #faces button.long-name strong{font-size:clamp(10px,1.52vw,14px)}
  #faces small{font-size:12px}
 }
-/* Share one row between ratings and move details on short screens. */
+/* Leave a compact ratings strip below the portraits on short screens. */
 @media(min-width:540px) and (max-height:550px){
- .selecting #lineup{display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
  .selecting h2{padding-bottom:6px;margin-bottom:7px}
- #sides,#faces{grid-column:1/-1}
- #faces{grid-template-columns:repeat(10,minmax(0,1fr));margin:11px 0 7px}
+ #faces{grid-template-columns:repeat(11,minmax(0,1fr));margin:11px 0 7px}
  #faces img{width:min(100%,clamp(38px,44vh - 102px,82px))}
  #faces button{padding-bottom:4px}
- #bio{grid-row:3/5;grid-column:1;grid-template-columns:39% 1fr;padding:5px 7px;gap:5px}
+ #bio{max-width:430px;margin:auto;grid-template-columns:39% 1fr;padding:5px 12px;gap:12px}
  #stats div{grid-template-columns:55px repeat(5,minmax(0,1fr));font-size:11px}
- #finishBio{grid-column:2;margin:0;gap:2px 6px;align-content:center}
- #finishBio span:first-child{font-size:11px}
- #finishDetail{flex-basis:100%;font-size:13px}
- #finishTip{grid-column:2;margin:2px 0 0;font-size:12px}
  .selecting #resume{margin-top:8px}
 }
 @media(min-width:540px) and (max-width:700px) and (max-height:550px){
- #bio b{font-size:16px}#special,#finishTip{font-size:11px}
- #finishName{font-size:15px}#finishDetail{font-size:12px}
+ #bio b{font-size:16px}
 }
 @media(min-width:540px) and (max-height:359px){
  .selecting h2{font-size:19px}
@@ -388,8 +371,6 @@ body.portrait #court{cursor:default}
  #faces strong{margin-bottom:1px}
  #bio{padding-block:5px}
  #stats{gap:4px}
- #finishBio{margin-top:5px}
- #finishDetail,#finishTip{font-size:12px}
 }
 @media(max-width:365px){
  #faces strong{font-size:11px}
@@ -402,7 +383,7 @@ body.portrait #court{cursor:default}
 @media(min-width:540px) and (max-height:550px){
  #matchCorner{flex-direction:row;gap:12px}
 }
-.explore #heckle{display:none}
+.explore #heckle:not(.suited){display:none}
 #parkControls{position:fixed;inset:var(--top) max(var(--pad),env(safe-area-inset-right)) auto max(var(--pad),env(safe-area-inset-left));display:flex;justify-content:space-between;pointer-events:none}
 #parkControls button{pointer-events:auto;min-height:44px;padding:0 12px 0 0}
 #parkControls button:before{content:"";height:27px;width:27px;padding:0}
@@ -421,6 +402,8 @@ body.portrait #court{cursor:default}
 #walkControls{position:fixed;inset:auto max(var(--pad),env(safe-area-inset-right)) var(--bot) max(var(--pad),env(safe-area-inset-left));display:flex;align-items:end;justify-content:center;gap:18px;pointer-events:none}
 #walkControls p{margin:0;padding:9px 14px;font:bold 15px/1.5 var(--arc);text-align:center;text-shadow:var(--outline)}
 #walkControls kbd{color:var(--acid);font:inherit}
+#streetWarning{position:fixed;left:50%;top:max(calc(var(--top) + 64px),18vh);transform:translateX(-50%);width:max-content;max-width:92vw;filter:drop-shadow(1px 3px 1px #05101e77)}
+#streetWarning:after{content:"";position:absolute;bottom:-8px;left:calc(50% - 6px);border-top:7px solid var(--acid);border-inline:6px solid transparent}
 #stick{width:112px;height:112px;align-items:center;justify-content:center;border-radius:50%;background:#0b1d3685;border:2px solid #c0daffc9;box-shadow:inset 0 0 18px #0c1e33ac,0 1px 6px #0014;touch-action:none;pointer-events:auto;cursor:move}
 #stick b{display:block;width:41px;height:41px;border-radius:50%;box-shadow:var(--rim);pointer-events:none}
 #stick{display:none}
@@ -431,7 +414,7 @@ body.portrait #court{cursor:default}
  .keyWalk{display:none}#stick{display:flex;flex-shrink:0}
 }
 #heckle{position:fixed;top:0;left:0;pointer-events:none;filter:drop-shadow(1px 3px 1px #05101e77);max-width:min(250px,48vw);width:max-content}
-#heckle span{display:block;background:linear-gradient(90deg,#111238b3,#16153bea 32%,#16153bea 68%,#111238ad);border-block:1px solid;border-image:var(--rules) 1;color:white;text-shadow:var(--outline);text-align:center;font:bold clamp(16px,2.48vmin,24px)/1.12 var(--arc);padding:7px 15px;text-wrap:balance;animation:arrive .15s ease-out}
+#heckle span,#streetWarning span{display:block;background:linear-gradient(90deg,#111238b3,#16153bea 32%,#16153bea 68%,#111238ad);border-block:1px solid;border-image:var(--rules) 1;color:white;text-shadow:var(--outline);text-align:center;font:bold clamp(16px,2.48vmin,24px)/1.12 var(--arc);padding:7px 15px;text-wrap:balance;animation:arrive .15s ease-out}
 #heckle span:lang(zh){font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;font-weight:700}
 #heckle.cheer span{font-size:clamp(18px,3vmin,27px);color:#fff4b0;background:linear-gradient(90deg,#122149bd,#131c3bef,#122149bd)}
 #heckle.beside:after{content:"";position:absolute;top:calc(50% - 5px);left:-8px;border-right:7px solid var(--acid);border-block:5px solid transparent}
@@ -481,7 +464,6 @@ body.portrait #court{cursor:default}
 <symbol id="paddle" viewBox="0 0 24 24"><path d="M6.2 14.4a8.2 8.2 0 1 1 3.4 3.4L5 22.1a2.15 2.15 0 0 1-3.1-3.05Z" fill="currentColor" stroke-width="1.3"/><path stroke="var(--acid)" d="m5.8 10 8.2 8.2" stroke-width="1.55"/><circle cx="19.5" cy="20.6" r="2.4" fill="currentColor" stroke="none"/></symbol>
 <symbol id="sound" viewBox="0 0 24 24"><path d="M11 4 5.8 9H3v6h2.8l5.2 5z" fill="currentColor"/><path d="M15 8a5.6 5.6 0 0 1 0 8m3-11a9.6 9.6 0 0 1 0 14"/></symbol>
 <symbol id="mute" viewBox="0 0 24 24"><path d="M11 4 5.8 9H3v6h2.8l5.2 5z" fill="currentColor"/><path d="m16 9 6 6m-6 0 6-6"/></symbol>
-<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4.4"/></symbol>
 <symbol id="fullsize" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
 <symbol id="exit" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
 <symbol id="controls" viewBox="0 0 24 24"><path d="M7 6h10c2.7 0 3.3 1.8 4 5.4l1.1 5.2c.5 3.1-2.6 4.3-4.4 2l-2.6-3.1H8.9l-2.6 3.1c-1.8 2.3-4.9 1.1-4.4-2L3 11.4C3.7 7.8 4.3 6 7 6Z"/><path d="M6 11h4M8 9v4m7-1.1h.16m2.6-1.8h.16" stroke-width="1.8"/></symbol>
@@ -503,12 +485,12 @@ body.portrait #court{cursor:default}
 <div id="tools">
 <button id="audio" class="round" aria-label="Mute sound" title="Mute sound (M)"><svg class="ic"><use href="#sound"/></svg></button>
 <button id="full" class="round" aria-label="Fullscreen" title="Fullscreen (F)"><svg class="ic"><use href="#fullsize"/></svg></button>
-<button id="menu" class="round" aria-label="Menu: pause and settings" aria-haspopup="dialog" aria-controls="overlay" title="Pause and settings (Esc)"><svg class="ic" aria-hidden="true"><use href="#pause"/></svg><span>Menu</span></button>
+<button id="menu" class="round" aria-haspopup="dialog" aria-controls="overlay" title="Menu (Esc)">Menu</button>
 </div>
-<button id="wind" class="small" aria-label="Change wind">
+<div id="wind" class="small" role="img" aria-label="Wind">
 <svg viewBox="0 0 38 24" width="38" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
 <path d="M5 6h15c6 0 6-6.5.4-5M1 12h33l-5-5m5 5-5 5M7 18h11c6 0 6 6 .4 5"/></svg>
-<span id="gust" hidden>Gust</span><strong id="speed"></strong></button>
+<span id="gust" hidden>Gust</span><strong id="speed"></strong></div>
 
 <div id="cue">
 <button id="action" type="button" aria-label="Power bar, tap to serve"><span id="timing" aria-hidden="true"><span id="tick"></span></span></button>
@@ -525,41 +507,40 @@ body.portrait #court{cursor:default}
 <section class="modal" role="dialog" aria-modal="true" aria-labelledby="title">
 <svg class="crest" viewBox="0 0 420 420" aria-hidden="true"><use href="#parkSeal"/></svg>
 <button id="close" class="round" aria-label="Close"><svg class="ic"><use href="#x"/></svg></button>
-<h2 id="title">Paused</h2>
+<h2 id="title">Game menu</h2>
 <div id="lineup" hidden>
 <div id="sides" class="seg"><button>Play as</button><button>Opponent</button></div>
 <div id="faces"></div>
-<div id="bio"><div><b id="playerName"></b><span id="special"></span></div>
+<div id="bio"><div><b id="playerName"></b></div>
 <div id="stats"></div></div>
-<p id="finishBio"><span>Finisher</span><strong id="finishName"></strong><span id="finishDetail"></span></p>
-<p id="finishTip">Land two returns, then hit the <b>gold band</b>.</p>
 </div>
 <div id="matchActions" role="group" aria-label="Match actions">
 <button id="explore" class="secondary">Explore park</button>
 <button id="changePlayers" class="secondary">Select players</button>
 </div>
 <div id="settings">
-<div><h3>Match difficulty</h3><div class="seg" id="level"><button>Easy</button><button>Normal</button><button>Hard</button></div></div>
-<div><h3>Wind</h3><div class="seg" id="weather"><button>Still</button><button>Random</button><button>Gusts</button></div></div>
+<div><h3>Match difficulty</h3><div class="seg" id="level" role="group" aria-label="Match difficulty"><button title="Follow opponent rank">Auto</button><button>Easy</button><button>Normal</button><button>Hard</button></div></div>
 <div><h3>Camera</h3><div class="seg" id="angle"><button>Shoulder</button><button>Sideline</button><button>High</button></div></div>
-<div><h3>Lighting</h3><div class="seg" id="light"><button>Afternoon</button><button>Night</button></div></div>
+<div><h3>Lighting</h3><div class="seg" id="light" role="group" aria-label="Lighting"><button title="Sunrise and sunset in New York">Auto</button><button>Day</button><button>Night</button></div></div>
 <div><h3>Music</h3><div class="seg" id="music" role="group" aria-label="Music volume"><button>Off</button><button>Low</button><button>Normal</button></div></div>
 </div>
 <div id="rules" hidden>
 <p><strong>Aim</strong> with the mouse, A and D, or a touch drag. The ring shows where the ball will land. Aim into the wind if it turns red.</p>
 <p><strong>Power bar</strong> Tap the bar or the court, or press Space, to serve. For a faster return, tap when the marker reaches the gold band.</p>
-<p><strong>Finisher</strong> Land two returns to charge the bar. When it glows, hit the gold band to fire your player's signature shot. Charge carries over between points.</p>
 <p><strong>Choose a shot</strong> at lower right or press <kbd>1</kbd> Drive, <kbd>2</kbd> Topspin or <kbd>3</kbd> Chop.</p>
 <p><strong>Watch the edges.</strong> Sideline hits kick outward. The steel net can pop the ball up. Keep playing!</p>
 <p><strong>Scoring</strong> goes to 11, win by two. The gold dot marks the server. Serve changes every two points, then every point at 10–10. Win to face the next opponent.</p>
-<p><strong>Players</strong> or <kbd>R</kbd> lets you pick both sides. Open Menu to change the camera, wind or difficulty.</p>
-<p><strong>Explore park</strong> leaves the table and pauses the match. Drag to look around. Choose Group photo to pose with all ten players or Back to table to resume.</p>
+<p><strong>Players</strong> or <kbd>R</kbd> lets you pick both sides. On Auto, stronger opponents play faster and make fewer mistakes.</p>
+<p><strong>Explore park</strong> leaves the table and pauses the match. Drag to look around. Choose Group photo to pose with the whole roster or Back to table to resume.</p>
 </div>
 <div id="resultBox" hidden><div id="result"></div><p id="best"></p></div>
 <button class="main" id="resume"><span id="resumeLabel">Resume</span>
 <span id="challenger" hidden><img alt=""><span><small>Next opponent</small><strong></strong></span>
 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button>
-<div id="extra"><button class="secondary" id="restart">Restart match</button></div>
+<div id="extra">
+<button class="secondary" id="restart">Restart match</button>
+<a class="secondary" id="donate" href="https://givebutter.com/support-us" target="_blank" rel="noopener noreferrer" title="Seward Park Conservancy on Givebutter (opens in a new tab)">Donate to the park<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4 9 15M11 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-6"/></svg></a>
+</div>
 </section></div>
 <div id="parkControls" hidden>
 <button class="small" id="goBack">Back to table</button>
@@ -567,6 +548,7 @@ body.portrait #court{cursor:default}
 <button class="small" id="onFoot">Walk around</button>
 </div>
 <div id="walkControls" hidden>
+<div id="streetWarning" role="status" aria-live="polite" hidden><span>Don't cross the street!</span></div>
 <div id="stick" role="group" aria-label="Drag to walk"><b></b></div>
 <p class="keyWalk"><kbd>W A S D</kbd> to walk &nbsp; · &nbsp; Drag to look around &nbsp; · &nbsp; <kbd>Shift</kbd> to run</p>
 </div>
