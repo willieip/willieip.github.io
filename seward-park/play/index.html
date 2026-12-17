@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
 <meta name="twitter:image:alt" content="All ten Seward Park players posing with their paddles behind the table.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-8b36893d28ca.js"></script>
+<script defer fetchpriority="high" src="assets/game-2c0090b01341.js"></script>
 <script defer fetchpriority="high" src="assets/models-459e377670a7.js"></script>
 <script defer fetchpriority="high" src="assets/courtyard-d34af9ffe059.js"></script>
 <script defer fetchpriority="low" src="assets/visitors-5a1034f87e6a.js"></script>
@@ -177,7 +177,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #faces button{display:flex;min-width:0;flex-direction:column;gap:0;position:relative;background:none;text-shadow:var(--outline);padding-bottom:4px}
 #faces img{display:block;width:100%;aspect-ratio:1;object-fit:contain;object-position:center bottom;background:radial-gradient(ellipse at 40% 35%,#cfddff77,#3432769e 49%,#18133fb3 73%),var(--color);border-radius:50%;border:2px solid #bdc8eb;box-shadow:var(--lens)}
 #faces strong{font:bold clamp(14px,1.48vw,17px)/1 var(--arc);margin:11px 0 4px}
-#faces button:nth-child(2) strong{font-size:clamp(12px,1.36vw,16px)}
+#faces button.long-name strong{font-size:clamp(12px,1.36vw,16px)}
 #faces small{font:14px/1 var(--arc);color:#b8d7f3}
 #faces button i{position:absolute;top:0;left:0;font:bold 13px/1 var(--arc);padding:4px 7px;background:#a52238;color:#fff9dc;text-shadow:1px 1px var(--dark);box-shadow:var(--rim);border:1px solid #ffd198;border-radius:50%}
 #faces button i.cpu{background:var(--ocean)}
@@ -327,21 +327,21 @@ body.portrait #court{cursor:default}
  .modal.selecting{padding:14px 9px}
  #faces{gap:5px}
  #faces img{height:auto}
- #faces button:nth-child(2) strong{font-size:clamp(10px,3vw,13px);white-space:nowrap}
+ #faces button.long-name strong{font-size:clamp(10px,3vw,13px);white-space:nowrap}
 }
 @media(min-width:540px) and (max-height:550px){
  .modal.selecting{padding:8px 10px}
  #faces{gap:5px}
  #faces strong{font-size:clamp(11px,1.72vw,15px);letter-spacing:0}
  #faces small{font-size:11px}
- #faces button:nth-child(2) strong{font-size:clamp(10px,1.51vw,14px)}
+ #faces button.long-name strong{font-size:clamp(10px,1.51vw,14px)}
 }
 @media(min-width:610px) and (max-width:920px) and (min-height:551px) and (max-height:760px){
  .modal.selecting{width:min(900px,100%)}
  #faces{grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
  #faces img{width:min(100%,13vh)}
  #faces strong{font-size:clamp(11px,1.72vw,15px)}
- #faces button:nth-child(2) strong{font-size:clamp(10px,1.52vw,14px)}
+ #faces button.long-name strong{font-size:clamp(10px,1.52vw,14px)}
  #faces small{font-size:12px}
 }
 /* Share one row between ratings and move details on short screens. */
@@ -366,8 +366,10 @@ body.portrait #court{cursor:default}
 }
 @media(min-width:540px) and (max-height:359px){
  .selecting h2{font-size:19px}
- #faces small{display:none}
- #faces strong{margin:6px 0 1px}
+ #faces small{font-size:10px}
+ #faces strong{margin:5px 0 2px}
+ #faces button{padding-bottom:1px}
+ #faces button.long-name strong{font-size:clamp(9px,1.6vw,12px);white-space:nowrap;letter-spacing:-.02em}
  #faces{margin:9px 0 5px}
  .selecting #resume{margin-top:5px}
 }
@@ -381,8 +383,9 @@ body.portrait #court{cursor:default}
  .selecting #resume{margin-top:8px}
 }
 @media(max-width:609px) and (min-height:551px) and (max-height:619px),(max-width:539px) and (max-height:550px){
- #faces small{display:none}
- #faces{margin:8px 0 5px}
+ #faces small{font-size:11px}
+ #faces{margin:8px 0 5px;row-gap:4px}
+ #faces strong{margin-bottom:1px}
  #bio{padding-block:5px}
  #stats{gap:4px}
  #finishBio{margin-top:5px}
@@ -390,7 +393,7 @@ body.portrait #court{cursor:default}
 }
 @media(max-width:365px){
  #faces strong{font-size:11px}
- #faces button:nth-child(2) strong{font-size:9.5px}
+ #faces button.long-name strong{font-size:9.5px}
  #faces small{font-size:11px}
  #faces img{height:auto}
 }
@@ -444,6 +447,13 @@ body.portrait #court{cursor:default}
  #faces button{align-items:center}
  #faces button i{left:max(4px,50% - 4.83vh)}
  #faces strong{margin-top:5px}
+}
+@media(max-width:609px) and (max-height:670px),(min-width:610px) and (max-height:415px){
+ #faces button i{top:-3px;font-size:9px;padding:2px 4px}
+}
+@media(max-width:539px) and (max-height:619px){
+ #faces strong{margin-top:4px}
+ #faces button i{left:max(0px,50% - 30px)}
 }
 @media(max-width:380px){
  #parkControls button,#parkControls #goBack{font-size:12px;gap:4px;padding-right:7px}
