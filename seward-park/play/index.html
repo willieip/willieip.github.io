@@ -22,14 +22,16 @@
 <meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
 <meta name="twitter:image:alt" content="All eleven Seward Park players posing with their paddles behind the table.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-36b8118fe536.js"></script>
-<script defer fetchpriority="high" src="assets/models-543f7aedd232.js"></script>
-<script defer fetchpriority="high" src="assets/courtyard-d34af9ffe059.js"></script>
-<script defer fetchpriority="low" src="assets/visitors-5a1034f87e6a.js"></script>
+<script defer fetchpriority="high" src="assets/game-3af3a032535c.js"></script>
+<script defer fetchpriority="high" src="assets/models-40b178b6352b.js"></script>
+<script defer fetchpriority="high" src="assets/courtyard-010b844dfd41.js"></script>
+<template id="parkAssets">
+<script defer fetchpriority="low" src="assets/visitors-c15ea1027f91.js"></script>
 <script defer fetchpriority="low" src="assets/beaches-bc0625da027d.js"></script>
 <script defer fetchpriority="low" src="assets/one-more-game-8e71be5f3fb7.js"></script>
 <script defer fetchpriority="low" src="assets/not-closing-time-399640531afe.js"></script>
 <script defer fetchpriority="low" src="assets/save-my-place-66ded2c4c898.js"></script>
+</template>
 <!-- Karaoke samples for 仲未夠鐘 by 粵音資料集叢 (sound/kt).
      https://github.com/jyutnet/jyutnet-cantonese-syllables
      CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
@@ -75,7 +77,7 @@ button:disabled{cursor:default}
 .row:first-child{--team:#ab273c}
 .row+.row{margin-top:5px}
 .row:before{content:"";position:absolute;inset:15% -8% 12% 11%;background:linear-gradient(90deg,var(--team),#101338ee 50%,#0d1636bd 78%,transparent);z-index:-1;border-block:1px solid;border-image:linear-gradient(90deg,#ffedb6 10%,#fff8,transparent) 1}
-.row img{height:100%;aspect-ratio:1;object-fit:cover;object-position:center bottom;border:1.5px solid #fbecbc;border-radius:50%;box-shadow:var(--lens)}
+.row canvas{height:100%;aspect-ratio:1;object-fit:cover;object-position:center bottom;border:1.5px solid #fbecbc;border-radius:50%;box-shadow:var(--lens)}
 .row span{width:35%;font-weight:bold;text-align:center;letter-spacing:.035em;font-size:.88em}
 .row i{width:.41em;height:.41em;border-radius:50%}
 .row.serving i{background:radial-gradient(circle at 36% 24%,white,#ffdb63 46%,#e68915);box-shadow:0 0 6px #ffd975}
@@ -164,7 +166,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 .finished #matchActions{order:1;margin-top:12px}
 .finished #resume{margin-top:0;padding-inline:8px}
 #challenger{display:flex;align-items:center;gap:clamp(8px,3.3vw,13px);text-align:left;padding:8px 0}
-#challenger img{width:46px;height:46px;border-radius:50%;border:1.5px solid #fbecbc;box-shadow:var(--lens)}
+#challenger canvas{width:46px;height:46px;border-radius:50%;border:1.5px solid #fbecbc;box-shadow:var(--lens)}
 #challenger small{display:block;font:bold 10px/1.4 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#ffe6a4}
 #challenger strong{font:bold 24px/1.1 var(--arc);color:var(--cream)}
 #challenger svg{margin-left:9px}
@@ -175,7 +177,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
  .finished #best{font-size:15px;margin:10px 0}
  .finished #matchActions{margin-top:8px}
  #challenger{padding:5px 0}
- #challenger img{width:38px;height:38px}
+ #challenger canvas{width:38px;height:38px}
  #challenger strong{font-size:21px}
 }
 .modal.selecting{width:min(1120px,100%);padding:22px 27px 26px}
@@ -185,7 +187,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #sides span{font-size:20px}
 #faces{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:12px;margin:24px 0 20px}
 #faces button{display:flex;min-width:0;flex-direction:column;gap:0;position:relative;background:none;text-shadow:var(--outline);padding-bottom:4px}
-#faces img{display:block;width:100%;aspect-ratio:1;object-fit:contain;object-position:center bottom;background:radial-gradient(ellipse at 40% 35%,#cfddff77,#3432769e 49%,#18133fb3 73%),var(--color);border-radius:50%;border:2px solid #bdc8eb;box-shadow:var(--lens)}
+#faces canvas{display:block;width:100%;aspect-ratio:1;object-fit:contain;object-position:center bottom;background:radial-gradient(ellipse at 40% 35%,#cfddff77,#3432769e 49%,#18133fb3 73%),var(--color);border-radius:50%;border:2px solid #bdc8eb;box-shadow:var(--lens)}
 #faces strong{font:bold clamp(14px,1.48vw,17px)/1 var(--arc);margin:11px 0 4px}
 #faces button.long-name strong{font-size:clamp(12px,1.36vw,16px)}
 #faces small{font:14px/1 var(--arc);color:#b8d7f3}
@@ -193,7 +195,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #faces button i.cpu{background:var(--ocean)}
 #faces .picked{color:var(--acid)}
 #faces .picked small{color:#fff4c1}
-#faces .picked img{background:radial-gradient(ellipse at 45% 36%,#ffcdaa,#b5283b 62%,#450829);border-color:#ffe895;box-shadow:var(--lens),0 0 0 3px #e4aa55,0 0 19px #f9be5abd}
+#faces .picked canvas{background:radial-gradient(ellipse at 45% 36%,#ffcdaa,#b5283b 62%,#450829);border-color:#ffe895;box-shadow:var(--lens),0 0 0 3px #e4aa55,0 0 19px #f9be5abd}
 #bio{display:grid;grid-template-columns:42% 1fr;align-items:center;gap:20px;padding:14px 20px;background:linear-gradient(90deg,transparent,#090d308f 20%,#0a0b2c9e 80%,transparent);border-block:1px solid;border-image:var(--rules) 1}
 #bio b{display:block;font:italic 28px/1.12 var(--arc);text-shadow:2px 3px 0 var(--dark)}
 #stats{display:grid;gap:7px}
@@ -202,7 +204,9 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #stats .on{background:linear-gradient(#eaffff,#97edfc 35%,#4188ac)}
 #savePhoto{position:fixed;bottom:max(var(--bot),env(safe-area-inset-bottom),18px);left:50%;transform:translateX(-50%);min-height:48px;--glow:#fff897;--core:#d54a24}
 body.portrait #court{cursor:default}
-.explore :is(#matchCorner,#cue,#bottom,#tools,#point,#note,#wide,#wind){display:none}
+:is(.explore,.watching) :is(#matchCorner,#cue,#bottom,#tools,#point,#note,#wide,#wind),.watching #heckle{display:none}
+#join{position:fixed;inset:0;width:100%;height:100%;z-index:6;transform:none;touch-action:none}
+#join:focus-visible{outline-offset:-4px}
 .explore #court{cursor:grab}.explore #court:active{cursor:grabbing}
 #load{display:grid;place-content:center;justify-items:center;gap:clamp(16px,3vmin,25px);padding:var(--top) var(--pad) var(--bot);background:#1d332c;color:#fff;z-index:10;transition:opacity .18s}
 #load svg{width:clamp(100px,21vmin,164px);height:auto}
@@ -245,7 +249,7 @@ body.portrait #court{cursor:default}
  #note{top:12%;font-size:18px}
  .modal{padding:16px}.modal .main{font-size:20px}#extra{gap:6px}.secondary,.seg button{font-size:14px}
  .modal.selecting{padding:17px 12px}
- #faces img{height:auto}
+ #faces canvas{height:auto}
  #bio{padding:10px}#stats i{height:10px}
 }
 @media(max-width:425px){
@@ -259,7 +263,7 @@ body.portrait #court{cursor:default}
  :root{--pad:12px}
  #board{--size:33px}#matchLabel{display:none}
  #wind{height:28px;font-size:12px}#note{top:10%}
- #faces img{width:min(100%,18vh,92px);height:auto}
+ #faces canvas{width:min(100%,18vh,92px);height:auto}
  .modal.selecting{padding:10px 15px 13px}
  .modal h2{margin-bottom:10px;font-size:24px}#close{top:7px;width:32px;height:32px}
  #faces{margin:12px 0}#stats{gap:4px}#bio{padding:6px 12px}.modal .main{margin-top:10px;min-height:36px;font-size:18px}
@@ -317,13 +321,13 @@ body.portrait #court{cursor:default}
  #faces button{grid-column:span 2}
  #faces button:nth-child(9){grid-column:2/span 2}
  #faces button i{left:max(0px,50% - min(5vh,47.5px))}
- #faces img{width:min(100%,10vh,95px);aspect-ratio:1}
+ #faces canvas{width:min(100%,10vh,95px);aspect-ratio:1}
  #faces strong{font-size:clamp(12px,3.15vw,16px);letter-spacing:0}
 }
 @media(max-width:440px){
  .modal.selecting{padding:14px 9px}
  #faces{gap:5px}
- #faces img{height:auto}
+ #faces canvas{height:auto}
  #faces button.long-name strong{font-size:clamp(10px,3vw,13px);white-space:nowrap}
 }
 @media(min-width:540px) and (max-height:550px){
@@ -336,7 +340,7 @@ body.portrait #court{cursor:default}
 @media(min-width:610px) and (max-width:920px) and (min-height:551px) and (max-height:760px){
  .modal.selecting{width:min(900px,100%)}
  #faces{grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
- #faces img{width:min(100%,13vh)}
+ #faces canvas{width:min(100%,13vh)}
  #faces strong{font-size:clamp(11px,1.72vw,15px)}
  #faces button.long-name strong{font-size:clamp(10px,1.52vw,14px)}
  #faces small{font-size:12px}
@@ -345,7 +349,7 @@ body.portrait #court{cursor:default}
 @media(min-width:540px) and (max-height:550px){
  .selecting h2{padding-bottom:6px;margin-bottom:7px}
  #faces{grid-template-columns:repeat(11,minmax(0,1fr));margin:11px 0 7px}
- #faces img{width:min(100%,clamp(38px,44vh - 102px,82px))}
+ #faces canvas{width:min(100%,clamp(38px,44vh - 102px,82px))}
  #faces button{padding-bottom:4px}
  #bio{max-width:430px;margin:auto;grid-template-columns:39% 1fr;padding:5px 12px;gap:12px}
  #stats div{grid-template-columns:55px repeat(5,minmax(0,1fr));font-size:11px}
@@ -367,7 +371,7 @@ body.portrait #court{cursor:default}
  .modal.selecting{padding-block:9px}
  .selecting h2{font-size:20px;padding-block:6px 9px;margin-bottom:10px}
  #faces{margin:10px 0 8px;row-gap:5px}
- #faces img{width:min(100%,clamp(44px,30dvh - 140px,10dvh))}
+ #faces canvas{width:min(100%,clamp(44px,30dvh - 140px,10dvh))}
  #faces button{padding-bottom:2px}
  #bio{padding-block:7px}
  .selecting #resume{margin-top:8px}
@@ -383,7 +387,7 @@ body.portrait #court{cursor:default}
  #faces strong{font-size:11px}
  #faces button.long-name strong{font-size:9.5px}
  #faces small{font-size:11px}
- #faces img{height:auto}
+ #faces canvas{height:auto}
 }
 #leave{--glow:#78f8ce;--core:#097563;pointer-events:auto;font-size:17px;gap:8px}
 #leave.small svg:first-child{width:34px;height:34px;padding:6px}
@@ -483,8 +487,8 @@ body.portrait #court{cursor:default}
 <div id="wide" hidden>WIDE</div>
 <div id="matchCorner">
 <div id="board" aria-live="polite">
-<div class="row serving"><img alt=""><span>1P</span><i></i><b>0</b></div>
-<div class="row"><img alt=""><span>CPU</span><i></i><b>0</b></div>
+<div class="row serving"><canvas role="img"></canvas><span>1P</span><i></i><b>0</b></div>
+<div class="row"><canvas role="img"></canvas><span>CPU</span><i></i><b>0</b></div>
 <div id="matchLabel">FIRST TO 11</div></div>
 <button class="small" id="leave" title="Leave the table and walk around the park (L)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="4" r="2"/><path d="m6 22 4-6 2-8 3 5 5 1M5 13l2-4 5-1m-1 6 5 4 1 4"/></svg>Explore park</button>
 </div>
@@ -542,7 +546,7 @@ body.portrait #court{cursor:default}
 </div>
 <div id="resultBox" hidden><div id="result"></div><p id="best"></p></div>
 <button class="main" id="resume"><span id="resumeLabel">Resume</span>
-<span id="challenger" hidden><img alt=""><span><small>Next opponent</small><strong></strong></span>
+<span id="challenger" hidden><canvas aria-hidden="true"></canvas><span><small>Next opponent</small><strong></strong></span>
 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button>
 <div id="extra">
 <button class="secondary" id="restart">Restart match</button>
@@ -561,5 +565,6 @@ body.portrait #court{cursor:default}
 </div>
 <button class="small" id="savePhoto" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg>Save photo</button>
 </div>
+<button id="join" type="button" hidden aria-label="Return to your match"></button>
 
 </body></html>
