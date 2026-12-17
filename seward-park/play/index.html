@@ -10,20 +10,20 @@
 <meta property="og:title" content="Seward Park Table Tennis">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://willieip.me/seward-park/play/">
-<meta property="og:image" content="https://willieip.me/seward-park/play/assets/group-photo-39057efa861c.jpg">
-<meta property="og:image:secure_url" content="https://willieip.me/seward-park/play/assets/group-photo-39057efa861c.jpg">
+<meta property="og:image" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
+<meta property="og:image:secure_url" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1812">
 <meta property="og:image:height" content="1282">
-<meta property="og:image:alt" content="All nine Seward Park players posing with their paddles behind the table.">
+<meta property="og:image:alt" content="All ten Seward Park players posing with their paddles behind the table.">
 <meta property="og:description" content="First to 11, win by two.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Seward Park Table Tennis">
-<meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-39057efa861c.jpg">
-<meta name="twitter:image:alt" content="All nine Seward Park players posing with their paddles behind the table.">
+<meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-6400e90a59fb.jpg">
+<meta name="twitter:image:alt" content="All ten Seward Park players posing with their paddles behind the table.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-f0286926bc68.js"></script>
-<script defer fetchpriority="high" src="assets/models-c3caf7f768ee.js"></script>
+<script defer fetchpriority="high" src="assets/game-8b36893d28ca.js"></script>
+<script defer fetchpriority="high" src="assets/models-459e377670a7.js"></script>
 <script defer fetchpriority="high" src="assets/courtyard-d34af9ffe059.js"></script>
 <script defer fetchpriority="low" src="assets/visitors-5a1034f87e6a.js"></script>
 <script defer fetchpriority="low" src="assets/one-more-game-af5a55ce3ce4.js"></script>
@@ -173,10 +173,11 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #sides button{height:44px;justify-content:space-between;padding:0 18px;border-block:1px solid #acc6e077;background-color:#0e103d70}
 #sides b{font-weight:400;font-size:16px;opacity:.94}
 #sides span{font-size:20px}
-#faces{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:12px;margin:24px 0 20px}
+#faces{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px;margin:24px 0 20px}
 #faces button{display:flex;min-width:0;flex-direction:column;gap:0;position:relative;background:none;text-shadow:var(--outline);padding-bottom:4px}
 #faces img{display:block;width:100%;aspect-ratio:1;object-fit:contain;object-position:center bottom;background:radial-gradient(ellipse at 40% 35%,#cfddff77,#3432769e 49%,#18133fb3 73%),var(--color);border-radius:50%;border:2px solid #bdc8eb;box-shadow:var(--lens)}
 #faces strong{font:bold clamp(14px,1.48vw,17px)/1 var(--arc);margin:11px 0 4px}
+#faces button:nth-child(2) strong{font-size:clamp(12px,1.36vw,16px)}
 #faces small{font:14px/1 var(--arc);color:#b8d7f3}
 #faces button i{position:absolute;top:0;left:0;font:bold 13px/1 var(--arc);padding:4px 7px;background:#a52238;color:#fff9dc;text-shadow:1px 1px var(--dark);box-shadow:var(--rim);border:1px solid #ffd198;border-radius:50%}
 #faces button i.cpu{background:var(--ocean)}
@@ -247,7 +248,6 @@ body.portrait #court{cursor:default}
  #note{top:12%;font-size:18px}
  .modal{padding:16px}.modal .main{font-size:20px}#extra{gap:6px}.secondary,.seg button{font-size:14px}
  .modal.selecting{padding:17px 12px}
- #faces{grid-template-columns:repeat(3,minmax(0,1fr))}
  #faces img{height:auto}
  #bio{padding:10px}#stats i{height:10px}
 }
@@ -313,10 +313,13 @@ body.portrait #court{cursor:default}
  .paused .seg{padding-block:0}
  .paused #close{top:4px}
 }
-/* Three rows on narrow and portrait screens. */
-@media(max-width:920px) and (min-height:551px){
+/* Stagger 3, 4, 3 portraits on phones without shrinking the tap targets. */
+@media(max-width:539px),(min-width:540px) and (max-width:609px) and (min-height:551px),(min-width:610px) and (max-width:920px) and (min-height:761px){
  .modal.selecting{width:min(606px,100%);padding:14px}
- #faces{grid-template-columns:repeat(3,minmax(0,1fr));margin:15px 0}
+ #faces{grid-template-columns:repeat(8,minmax(0,1fr));gap:10px 8px;margin:15px 0}
+ #faces button{grid-column:span 2}
+ #faces button:first-child,#faces button:nth-child(8){grid-column:2/span 2}
+ #faces button i{left:max(0px,50% - min(5vh,47.5px))}
  #faces img{width:min(100%,10vh,95px);aspect-ratio:1}
  #faces strong{font-size:clamp(12px,3.15vw,16px);letter-spacing:0}
 }
@@ -324,7 +327,7 @@ body.portrait #court{cursor:default}
  .modal.selecting{padding:14px 9px}
  #faces{gap:5px}
  #faces img{height:auto}
- #faces button:nth-child(2) strong{font-size:clamp(10px,3vw,13px)}
+ #faces button:nth-child(2) strong{font-size:clamp(10px,3vw,13px);white-space:nowrap}
 }
 @media(min-width:540px) and (max-height:550px){
  .modal.selecting{padding:8px 10px}
@@ -335,7 +338,7 @@ body.portrait #court{cursor:default}
 }
 @media(min-width:610px) and (max-width:920px) and (min-height:551px) and (max-height:760px){
  .modal.selecting{width:min(900px,100%)}
- #faces{grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+ #faces{grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
  #faces img{width:min(100%,13vh)}
  #faces strong{font-size:clamp(11px,1.72vw,15px)}
  #faces button:nth-child(2) strong{font-size:clamp(10px,1.52vw,14px)}
@@ -346,7 +349,7 @@ body.portrait #court{cursor:default}
  .selecting #lineup{display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
  .selecting h2{padding-bottom:6px;margin-bottom:7px}
  #sides,#faces{grid-column:1/-1}
- #faces{grid-template-columns:repeat(9,minmax(0,1fr));margin:11px 0 7px}
+ #faces{grid-template-columns:repeat(10,minmax(0,1fr));margin:11px 0 7px}
  #faces img{width:min(100%,clamp(38px,44vh - 102px,82px))}
  #faces button{padding-bottom:4px}
  #bio{grid-row:3/5;grid-column:1;grid-template-columns:39% 1fr;padding:5px 7px;gap:5px}
@@ -368,14 +371,22 @@ body.portrait #court{cursor:default}
  #faces{margin:9px 0 5px}
  .selecting #resume{margin-top:5px}
 }
-@media(max-width:539px) and (max-height:660px){
+@media(max-width:609px) and (min-height:551px) and (max-height:780px),(max-width:539px) and (max-height:550px){
  .modal.selecting{padding-block:9px}
  .selecting h2{font-size:20px;padding-block:6px 9px;margin-bottom:10px}
- #faces{margin:10px 0 8px}
- #faces img{width:min(100%,8.1vh)}
- #faces button{padding-bottom:3px}
+ #faces{margin:10px 0 8px;row-gap:5px}
+ #faces img{width:min(100%,clamp(44px,30dvh - 140px,10dvh))}
+ #faces button{padding-bottom:2px}
  #bio{padding-block:7px}
  .selecting #resume{margin-top:8px}
+}
+@media(max-width:609px) and (min-height:551px) and (max-height:619px),(max-width:539px) and (max-height:550px){
+ #faces small{display:none}
+ #faces{margin:8px 0 5px}
+ #bio{padding-block:5px}
+ #stats{gap:4px}
+ #finishBio{margin-top:5px}
+ #finishDetail,#finishTip{font-size:12px}
 }
 @media(max-width:365px){
  #faces strong{font-size:11px}
@@ -532,7 +543,7 @@ body.portrait #court{cursor:default}
 <p><strong>Watch the edges.</strong> Sideline hits kick outward. The steel net can pop the ball up. Keep playing!</p>
 <p><strong>Scoring</strong> goes to 11, win by two. The gold dot marks the server. Serve changes every two points, then every point at 10–10. Win to face the next opponent.</p>
 <p><strong>Players</strong> or <kbd>R</kbd> lets you pick both sides. Open Menu to change the camera, wind or difficulty.</p>
-<p><strong>Explore park</strong> leaves the table and pauses the match. Drag to look around. Choose Group photo to pose with all nine players or Back to table to resume.</p>
+<p><strong>Explore park</strong> leaves the table and pauses the match. Drag to look around. Choose Group photo to pose with all ten players or Back to table to resume.</p>
 </div>
 <div id="resultBox" hidden><div id="result"></div><p id="best"></p></div>
 <button class="main" id="resume"><span id="resumeLabel">Resume</span>
