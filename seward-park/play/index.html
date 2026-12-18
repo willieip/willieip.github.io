@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
 <meta name="twitter:image:alt" content="All eleven Seward Park players posing with their paddles behind the table.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-3af3a032535c.js"></script>
+<script defer fetchpriority="high" src="assets/game-3469e024ee42.js"></script>
 <script defer fetchpriority="high" src="assets/models-40b178b6352b.js"></script>
 <script defer fetchpriority="high" src="assets/courtyard-010b844dfd41.js"></script>
 <template id="parkAssets">
@@ -122,6 +122,21 @@ button:disabled{cursor:default}
 #action[data-stage="locked"] #tick{background:#ffda74}
 kbd{font:bold 11px/1 Arial,sans-serif;text-transform:uppercase;color:white;letter-spacing:.05em;background:#121025a1;border-radius:3px;padding:4px 6px;text-shadow:none;box-shadow:0 0 0 1px #fff9,0 2px 0 #fff8}
 #note,#point{position:fixed;top:9%;left:50%;transform:translateX(-50%);font:italic bold clamp(22px,3.7vmin,38px)/1 var(--arc);color:#fff2c7;letter-spacing:.01em;text-align:center;pointer-events:none;text-shadow:var(--outline),0 2px 10px #000c;animation:arrive .21s ease-out;white-space:nowrap}
+#note.arrival{
+ padding:.33em 1.35em .4em;top:calc(var(--top) + 20px);
+ font-size:clamp(16px,min(3.4vmin,2.7vw),36px);animation:none;
+ color:#fff4d4;line-height:1.1;text-shadow:0 2px 2px #310821;
+ background:linear-gradient(90deg,transparent,#610524df 14%,#981833f5 50%,#610524df 86%,transparent)
+}
+#note.arrival:before,#note.arrival:after{
+ content:"";position:absolute;inset:0 4% auto;height:1px;
+ background:linear-gradient(90deg,transparent,#f7d386 22%,#fff5c9 50%,#f7d386 78%,transparent)
+}
+#note.arrival:after{top:auto;bottom:0}
+@media(max-width:680px){#note.arrival{font-size:17px;top:calc(var(--top) + 171px)}}
+@media(max-width:425px){#note.arrival{top:calc(var(--top) + 155px)}}
+@media(min-width:540px) and (max-width:920px) and (max-height:550px){#note.arrival{top:calc(var(--top) + 54px);font-size:16px;padding-inline:1em}}
+@media(max-width:539px) and (max-height:490px){#note.arrival{top:calc(var(--top) + 82px);left:auto;right:var(--pad);transform:none;font-size:min(3vw,14px);padding-inline:1em}}
 #point{top:66%;font-size:clamp(35px,6vmin,62px)}
 #point small{display:block;font-size:clamp(15px,2.25vmin,22px);margin:8px auto 0;padding:5px 22px 6px;border-radius:var(--cut);background:var(--ocean);color:white;text-shadow:1px 2px 0 var(--dark);-webkit-text-stroke:0;box-shadow:var(--rim);width:max-content}
 @keyframes arrive{from{opacity:0;scale:.8}to{opacity:1;scale:1}}
@@ -142,7 +157,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 .modal .main{font-size:22px;border-block:1px solid;border-image:linear-gradient(90deg,transparent,#ffd988,transparent) 1}
 .secondary{font-size:17px;min-height:40px;background:linear-gradient(90deg,transparent,#374b89a1 20%,#3d367eb0 80%,transparent);border-block:1px solid;border-image:var(--rules) 1}
 #matchActions{display:flex;gap:8px;grid-column:1/-1}
-#matchActions button{flex:1;margin:0;min-height:44px}
+#matchActions button{flex:1;min-width:0;margin:0;min-height:44px;text-wrap:balance}
 #explore{background:linear-gradient(90deg,#102e3d,#175347 50%,#102e3d);color:#f1fff6}
 #extra{display:flex;gap:10px}
 #extra .secondary{flex:1;min-height:44px}
@@ -527,6 +542,7 @@ body.portrait #court{cursor:default}
 </div>
 <div id="matchActions" role="group" aria-label="Match actions">
 <button id="explore" class="secondary">Explore park</button>
+<button id="switchEnds" class="secondary" title="Switch ends (V)" aria-keyshortcuts="V">Switch ends</button>
 <button id="changePlayers" class="secondary">Select players</button>
 </div>
 <div id="settings">
@@ -542,6 +558,7 @@ body.portrait #court{cursor:default}
 <p><strong>Watch the edges.</strong> Sideline hits kick outward. The steel net can pop the ball up. Keep playing!</p>
 <p><strong>Scoring</strong> goes to 11, win by two. The gold dot marks the server. Serve changes every two points, then every point at 10–10. Win to face the next opponent.</p>
 <p><strong>Players</strong> or <kbd>R</kbd> lets you pick both sides. On Auto, stronger opponents play faster and make fewer mistakes.</p>
+<p><strong>Switch ends</strong> in Menu or press <kbd>V</kbd> to play from the other end of the table.</p>
 <p><strong>Explore park</strong> leaves the table and pauses the match. Drag to look around. Choose Group photo to pose with the whole roster or Back to table to resume.</p>
 </div>
 <div id="resultBox" hidden><div id="result"></div><p id="best"></p></div>
