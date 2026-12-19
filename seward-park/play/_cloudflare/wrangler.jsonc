@@ -1,0 +1,8 @@
+{
+  "name": "sewardparktabletennis",
+  "compatibility_date": "2026-05-15",
+  // Keep domain and redirect settings in the Cloudflare dashboard.
+  "workers_dev": true,
+  "build": { "command": "node build.mjs" },
+  "assets": { "directory": "./dist" }
+}
