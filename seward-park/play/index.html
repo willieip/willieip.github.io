@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#1d332c">
 <title>Seward Park Table Tennis</title>
-<link rel="canonical" href="https://willieip.me/seward-park/play/">
+<link rel="canonical" href="https://sewardparktabletennis.com/">
 <meta name="description" content="First to 11, win by two.">
 <meta property="og:title" content="Seward Park Table Tennis">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://willieip.me/seward-park/play/">
-<meta property="og:image" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
-<meta property="og:image:secure_url" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
+<meta property="og:url" content="https://sewardparktabletennis.com/">
+<meta property="og:image" content="https://sewardparktabletennis.com/assets/group-photo-96e9a34b0721.jpg">
+<meta property="og:image:secure_url" content="https://sewardparktabletennis.com/assets/group-photo-96e9a34b0721.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1812">
 <meta property="og:image:height" content="1282">
@@ -19,10 +19,10 @@
 <meta property="og:description" content="First to 11, win by two.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Seward Park Table Tennis">
-<meta name="twitter:image" content="https://willieip.me/seward-park/play/assets/group-photo-96e9a34b0721.jpg">
+<meta name="twitter:image" content="https://sewardparktabletennis.com/assets/group-photo-96e9a34b0721.jpg">
 <meta name="twitter:image:alt" content="All eleven Seward Park players posing with their paddles behind the table.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-3469e024ee42.js"></script>
+<script defer fetchpriority="high" src="assets/game-9124261cac70.js"></script>
 <script defer fetchpriority="high" src="assets/models-40b178b6352b.js"></script>
 <script defer fetchpriority="high" src="assets/courtyard-010b844dfd41.js"></script>
 <template id="parkAssets">
@@ -138,6 +138,7 @@ kbd{font:bold 11px/1 Arial,sans-serif;text-transform:uppercase;color:white;lette
 @media(min-width:540px) and (max-width:920px) and (max-height:550px){#note.arrival{top:calc(var(--top) + 54px);font-size:16px;padding-inline:1em}}
 @media(max-width:539px) and (max-height:490px){#note.arrival{top:calc(var(--top) + 82px);left:auto;right:var(--pad);transform:none;font-size:min(3vw,14px);padding-inline:1em}}
 #point{top:66%;font-size:clamp(35px,6vmin,62px)}
+#point.guest{font-size:min(8.7vw,clamp(30px,6vmin,62px))}
 #point small{display:block;font-size:clamp(15px,2.25vmin,22px);margin:8px auto 0;padding:5px 22px 6px;border-radius:var(--cut);background:var(--ocean);color:white;text-shadow:1px 2px 0 var(--dark);-webkit-text-stroke:0;box-shadow:var(--rim);width:max-content}
 @keyframes arrive{from{opacity:0;scale:.8}to{opacity:1;scale:1}}
 #wide{position:fixed;top:0;left:0;pointer-events:none;color:white;background:var(--red);border:1.5px solid white;box-shadow:1px 2px var(--dark);text-shadow:1px 1px var(--dark);padding:3px 7px;font:13px/1 var(--arc);border-radius:6px}
@@ -185,6 +186,13 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #challenger small{display:block;font:bold 10px/1.4 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#ffe6a4}
 #challenger strong{font:bold 24px/1.1 var(--arc);color:var(--cream)}
 #challenger svg{margin-left:9px}
+@media(max-width:390px){
+ #challenger{gap:8px}
+ #challenger canvas{width:38px;height:38px}
+ #challenger strong{font-size:clamp(18px,5.6vw,22px)}
+ #challenger svg{margin-left:0}
+ .finished h2{letter-spacing:.07em;padding-inline:0;text-wrap:balance}
+}
 @media(max-height:430px){
  .modal.finished{padding-block:10px}
  .finished h2{margin-bottom:8px;padding-bottom:6px}
@@ -319,7 +327,6 @@ body.portrait #court{cursor:default}
  .paused #settings>div{display:grid;grid-template-columns:26% 1fr;align-items:center}
  .paused h3{font-size:clamp(13px,3.9vw,16px);margin:0}
  .paused .seg{gap:0}
- .paused #level button{font-size:clamp(11px,3.3vw,15px);letter-spacing:0}
  .paused .seg button{font-size:clamp(12px,3.7vw,15px)}
 }
 @media(min-width:540px) and (max-height:360px){
@@ -428,8 +435,12 @@ body.portrait #court{cursor:default}
 #walkControls{position:fixed;inset:auto max(var(--pad),env(safe-area-inset-right)) var(--bot) max(var(--pad),env(safe-area-inset-left));display:flex;align-items:end;justify-content:center;gap:18px;pointer-events:none}
 #walkControls p{margin:0;padding:9px 14px;font:bold 15px/1.5 var(--arc);text-align:center;text-shadow:var(--outline)}
 #walkControls kbd{color:var(--acid);font:inherit}
-#streetWarning{position:fixed;left:50%;top:max(calc(var(--top) + 64px),18vh);transform:translateX(-50%);width:max-content;max-width:92vw;filter:drop-shadow(1px 3px 1px #05101e77)}
-#streetWarning:after{content:"";position:absolute;bottom:-8px;left:calc(50% - 6px);border-top:7px solid var(--acid);border-inline:6px solid transparent}
+#streetWarning{position:fixed;left:50%;top:max(calc(var(--top) + 64px),16vh);transform:translateX(-50%);width:min(93vw,25em);font-size:clamp(16px,2.5vmin,23px);filter:drop-shadow(1px 3px 1px #05101e77);pointer-events:none}
+#streetWarning span{display:flex;align-items:center;gap:.72em;animation:arrive .15s ease-out;background:linear-gradient(90deg,#111238ec,#16153bf0 70%,#111238d4);border-block:1px solid;border-image:var(--rules) 1;padding:.58em .9em;color:white;text-shadow:var(--outline);font:bold 1em/1.2 var(--arc)}
+#streetWarning canvas{width:2.8em;height:2.8em;flex:none;border-radius:50%;border:1.5px solid #fbecbc;box-shadow:var(--lens);background-image:radial-gradient(at 39% 30%,#e1eeff61,#0c1232b5)}
+#streetWarning strong{display:block;color:var(--acid);font:bold .7em/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.24em}
+#streetWarning b{text-wrap:balance}
+@media(max-width:390px),(max-height:450px){#streetWarning span{padding:.46em .65em;gap:.6em}#streetWarning canvas{width:2.4em;height:2.4em}}
 #stick{width:112px;height:112px;align-items:center;justify-content:center;border-radius:50%;background:#0b1d3685;border:2px solid #c0daffc9;box-shadow:inset 0 0 18px #0c1e33ac,0 1px 6px #0014;touch-action:none;pointer-events:auto;cursor:move}
 #stick b{display:block;width:41px;height:41px;border-radius:50%;box-shadow:var(--rim);pointer-events:none}
 #stick{display:none}
@@ -440,7 +451,7 @@ body.portrait #court{cursor:default}
  .keyWalk{display:none}#stick{display:flex;flex-shrink:0}
 }
 #heckle{position:fixed;top:0;left:0;pointer-events:none;filter:drop-shadow(1px 3px 1px #05101e77);max-width:min(250px,48vw);width:max-content}
-#heckle span,#streetWarning span{display:block;background:linear-gradient(90deg,#111238b3,#16153bea 32%,#16153bea 68%,#111238ad);border-block:1px solid;border-image:var(--rules) 1;color:white;text-shadow:var(--outline);text-align:center;font:bold clamp(16px,2.48vmin,24px)/1.12 var(--arc);padding:7px 15px;text-wrap:balance;animation:arrive .15s ease-out}
+#heckle span{display:block;background:linear-gradient(90deg,#111238b3,#16153bea 32%,#16153bea 68%,#111238ad);border-block:1px solid;border-image:var(--rules) 1;color:white;text-shadow:var(--outline);text-align:center;font:bold clamp(16px,2.48vmin,24px)/1.12 var(--arc);padding:7px 15px;text-wrap:balance;animation:arrive .15s ease-out}
 #heckle span:lang(zh){font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;font-weight:700}
 #heckle.cheer span{font-size:clamp(18px,3vmin,27px);color:#fff4b0;background:linear-gradient(90deg,#122149bd,#131c3bef,#122149bd)}
 #heckle.beside:after{content:"";position:absolute;top:calc(50% - 5px);left:-8px;border-right:7px solid var(--acid);border-block:5px solid transparent}
@@ -546,7 +557,7 @@ body.portrait #court{cursor:default}
 <button id="changePlayers" class="secondary">Select players</button>
 </div>
 <div id="settings">
-<div><h3>Match difficulty</h3><div class="seg" id="level" role="group" aria-label="Match difficulty"><button title="Follow opponent rank">Auto</button><button>Easy</button><button>Normal</button><button>Hard</button></div></div>
+<div><h3>Match difficulty</h3><div class="seg" id="level" role="group" aria-label="Match difficulty"><button>Normal</button><button>Hard</button><button title="Follow opponent rank">Auto</button></div></div>
 <div><h3>Camera</h3><div class="seg" id="angle"><button>Shoulder</button><button>Sideline</button><button>High</button></div></div>
 <div><h3>Lighting</h3><div class="seg" id="light" role="group" aria-label="Lighting"><button title="Sunrise and sunset in New York">Auto</button><button>Day</button><button>Night</button></div></div>
 <div><h3>Music</h3><div class="seg" id="music" role="group" aria-label="Music volume"><button>Off</button><button>Low</button><button>Normal</button></div></div>
@@ -576,7 +587,7 @@ body.portrait #court{cursor:default}
 <button class="small" id="onFoot">Walk around</button>
 </div>
 <div id="walkControls" hidden>
-<div id="streetWarning" role="status" aria-live="polite" hidden><span>Don't cross the street!</span></div>
+<div id="streetWarning" role="status" aria-live="polite" aria-atomic="true" hidden><span><canvas aria-hidden="true"></canvas><b><strong></strong>HTTC is only open on Monday, Tuesday, and Saturday.</b></span></div>
 <div id="stick" role="group" aria-label="Drag to walk"><b></b></div>
 <p class="keyWalk"><kbd>W A S D</kbd> to walk &nbsp; · &nbsp; Drag to look around &nbsp; · &nbsp; <kbd>Shift</kbd> to run</p>
 </div>
