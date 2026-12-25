@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://sewardparktabletennis.com/assets/group-photo-2ec6c9d80a51.jpg">
 <meta name="twitter:image:alt" content="All eleven Seward Park players pose by the table under Christmas lights in the snow.">
 <meta name="twitter:description" content="First to 11, win by two.">
-<script defer fetchpriority="high" src="assets/game-1bb6c2016581.js"></script>
+<script defer fetchpriority="high" src="assets/game-769441158d3f.js"></script>
 <script defer fetchpriority="high" src="assets/models-39adf0fa049d.js"></script>
 <script defer fetchpriority="high" src="assets/courtyard-0d1ae1e73864.js"></script>
 <template id="parkAssets">
@@ -208,7 +208,7 @@ h3{margin:11px 0 5px;font:18px/1.1 var(--arc);color:#d6edff;letter-spacing:.04em
 #sides button{height:44px;justify-content:space-between;padding:0 18px;border-block:1px solid #acc6e077;background-color:#0e103d70}
 #sides b{font-weight:400;font-size:16px;opacity:.94}
 #sides span{font-size:20px}
-#faces{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:12px;margin:24px 0 20px}
+#faces{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin:24px 0 20px}
 #faces button{display:flex;min-width:0;flex-direction:column;gap:0;position:relative;background:none;text-shadow:var(--outline);padding-bottom:4px}
 #faces canvas{display:block;width:100%;aspect-ratio:1;object-fit:contain;object-position:center bottom;background:radial-gradient(ellipse at 40% 35%,#cfddff77,#3432769e 49%,#18133fb3 73%),var(--color);border-radius:50%;border:2px solid #bdc8eb;box-shadow:var(--lens)}
 #faces strong{font:bold clamp(14px,1.48vw,17px)/1 var(--arc);margin:11px 0 4px}
@@ -336,12 +336,10 @@ body.portrait #court{cursor:default}
  .paused .seg{padding-block:0}
  .paused #close{top:4px}
 }
-/* Stagger 4, 4, 3 portraits on phones without shrinking the tap targets. */
+/* Three rows of four on phones. */
 @media(max-width:539px),(min-width:540px) and (max-width:609px) and (min-height:551px),(min-width:610px) and (max-width:920px) and (min-height:761px){
  .modal.selecting{width:min(606px,100%);padding:14px}
- #faces{grid-template-columns:repeat(8,minmax(0,1fr));gap:10px 8px;margin:15px 0}
- #faces button{grid-column:span 2}
- #faces button:nth-child(9){grid-column:2/span 2}
+ #faces{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px;margin:15px 0}
  #faces button i{left:max(0px,50% - min(5vh,47.5px))}
  #faces canvas{width:min(100%,10vh,95px);aspect-ratio:1}
  #faces strong{font-size:clamp(12px,3.15vw,16px);letter-spacing:0}
@@ -361,7 +359,7 @@ body.portrait #court{cursor:default}
 }
 @media(min-width:610px) and (max-width:920px) and (min-height:551px) and (max-height:760px){
  .modal.selecting{width:min(900px,100%)}
- #faces{grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
+ #faces{grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
  #faces canvas{width:min(100%,13vh)}
  #faces strong{font-size:clamp(11px,1.72vw,15px)}
  #faces button.long-name strong{font-size:clamp(10px,1.52vw,14px)}
@@ -370,7 +368,7 @@ body.portrait #court{cursor:default}
 /* Leave a compact ratings strip below the portraits on short screens. */
 @media(min-width:540px) and (max-height:550px){
  .selecting h2{padding-bottom:6px;margin-bottom:7px}
- #faces{grid-template-columns:repeat(11,minmax(0,1fr));margin:11px 0 7px}
+ #faces{grid-template-columns:repeat(12,minmax(0,1fr));margin:11px 0 7px}
  #faces canvas{width:min(100%,clamp(38px,44vh - 102px,82px))}
  #faces button{padding-bottom:4px}
  #bio{max-width:430px;margin:auto;grid-template-columns:39% 1fr;padding:5px 12px;gap:12px}
@@ -478,6 +476,40 @@ body.portrait #court{cursor:default}
 @media(max-width:380px){
  #parkControls button,#parkControls #goBack{font-size:12px;gap:4px;padding-right:7px}
 }
+/* A locked portrait opens the park clue without changing either player. */
+#faces .long-name{container-type:inline-size}
+#faces button.long-name strong{font-size:clamp(9px,18cqi,16px);letter-spacing:-.02em;white-space:nowrap}
+#faces .visitor canvas{border-color:#f5d184}
+#faces .visitor small{color:var(--acid)}
+#faces .visitor svg{display:none}
+#faces .locked canvas{filter:grayscale(1) brightness(.32)}
+#faces .locked svg{position:absolute;display:block;top:min(50cqi,5vh,47.5px);transform:translateY(-50%);width:clamp(16px,min(36cqi,4.7vh),35px);color:#ffdf8c;filter:drop-shadow(0 1px 3px #0a0a26)}
+@media(min-width:540px) and (max-height:550px){
+ #faces .locked svg{top:min(50cqi,clamp(19px,22vh - 51px,41px))}
+}
+#faces .hinted svg{color:#fff6d4}
+#faces .hinted strong{color:var(--acid)}
+#findPlayer,#foundPlayer{display:flex;justify-content:center;align-items:center;gap:clamp(9px,2vw,24px);font:bold clamp(15px,2.25vmin,22px)/1.15 var(--arc);text-shadow:var(--outline);border-block:1px solid;border-image:linear-gradient(90deg,transparent,#e5ac52 14%,#fff0aa 50%,#e5ac52 86%,transparent) 1}
+#findPlayer{min-height:84px;padding:8px 10px;background:linear-gradient(90deg,transparent,#0a0d30bd 18%,#101239c7 82%,transparent);text-wrap:balance}
+#visitFountain,#playChallenger{pointer-events:auto;flex:none;min-height:44px;padding:0 .96em;border:1px solid #f9df9e;border-radius:25px;background:linear-gradient(#b33937,#802031);color:#fff7de;box-shadow:var(--rim);font:bold clamp(14px,2vmin,18px)/1 var(--arc);letter-spacing:0}
+#foundPlayer{position:fixed;top:max(calc(var(--top) + 62px),10vh);left:50%;width:max-content;max-width:96vw;transform:translateX(-50%);padding:.55em 1em;background:linear-gradient(100deg,#0a1033ee,#24204ef5,#0b1235ed);box-shadow:0 3px 10px #05062744;gap:.75em;white-space:nowrap}
+#foundPlayer canvas{width:2.72em;height:2.72em;border-radius:50%;border:2px solid #ffe8b1;box-shadow:var(--lens);background:radial-gradient(ellipse at top,#e57746,#8b0e21)}
+#foundPlayer small{display:block;margin-bottom:.23em;color:var(--acid);font:bold .62em/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.11em}
+#foundPlayer strong{font-size:1.15em}
+@media(max-width:539px),(max-height:550px){
+ #findPlayer{min-height:56px;padding:5px 7px}
+ #foundPlayer{padding:6px 10px;gap:9px}
+ #visitFountain,#playChallenger{padding-inline:.8em}
+}
+@media(max-height:450px) and (min-width:680px){
+ #foundPlayer{top:var(--top)}
+ #foundPlayer canvas{width:2.3em;height:2.3em}
+}
+@media(max-width:359px){
+ #foundPlayer{padding:5px 8px;gap:7px;font-size:14px}
+ #foundPlayer canvas{width:2.3em;height:2.3em}
+ #playChallenger{padding-inline:.63em}
+}
 </style></head>
 <body>
 <div id="load" role="status" aria-atomic="true">
@@ -550,6 +582,7 @@ body.portrait #court{cursor:default}
 <div id="faces"></div>
 <div id="bio"><div><b id="playerName"></b></div>
 <div id="stats"></div></div>
+<div id="findPlayer" hidden><span role="status">Find The Challenger by the fountain.</span><button id="visitFountain">Explore park</button></div>
 </div>
 <div id="matchActions" role="group" aria-label="Match actions">
 <button id="explore" class="secondary">Explore park</button>
@@ -587,6 +620,9 @@ body.portrait #court{cursor:default}
 <button class="small" id="onFoot">Walk around</button>
 </div>
 <div id="walkControls" hidden>
+<div id="foundPlayer" hidden><canvas aria-hidden="true"></canvas>
+<div role="status"><small id="discovery"></small><strong>The Challenger</strong></div>
+<button id="playChallenger" aria-label="Play as The Challenger in a new match">Play as him</button></div>
 <div id="streetWarning" role="status" aria-live="polite" aria-atomic="true" hidden><span><canvas aria-hidden="true"></canvas><b><strong></strong>HTTC is only open on Monday, Tuesday, and Saturday.</b></span></div>
 <div id="stick" role="group" aria-label="Drag to walk"><b></b></div>
 <p class="keyWalk"><kbd>W A S D</kbd> to walk &nbsp; · &nbsp; Drag to look around &nbsp; · &nbsp; <kbd>Shift</kbd> to run</p>
